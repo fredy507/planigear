@@ -1,8 +1,8 @@
-﻿PLANDRA — VERSIÓN ALFA
+﻿PLANIGEAR — VERSIÓN BETA
 ======================
 
-Esta es una versión ALFA: una versión de prueba temprana, publicada para
-que se pueda usar y evaluar mientras el programa sigue en desarrollo.
+Esta es una versión BETA: una versión de prueba, publicada para que se
+pueda usar y evaluar mientras el programa sigue en desarrollo.
 
 Antes de usarla, tenga en cuenta:
 
@@ -29,4 +29,4 @@ Antes de usarla, tenga en cuenta:
      LICENSE.txt). Quien lo usa es responsable de revisar los resultados
      y del uso que haga de ellos.
 
-Para informar errores o enviar comentarios: plandra507@gmail.com
+Para informar errores o enviar comentarios: contact@planigear.com

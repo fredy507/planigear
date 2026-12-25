@@ -2,7 +2,7 @@
 
 CAD para topografía (Rust-IA), para Windows y Linux. Uso gratuito.
 
-> ⚠️ **Versión ALFA (de prueba).** Puede tener errores. Las curvas de nivel, la nivelación de plataformas, el cálculo de volúmenes y el diseño de caminos y calles están **en desarrollo**: sus resultados son orientativos y deben comprobarse con otro método antes de usarlos en planos, presupuestos u obras. Guarde copias de sus proyectos. Lea `AVISO_ALFA.txt`.
+> ⚠️ **Versión BETA (de prueba).** Puede tener errores. Las curvas de nivel, la nivelación de plataformas, el cálculo de volúmenes y el diseño de caminos y calles están **en desarrollo**: sus resultados son orientativos y deben comprobarse con otro método antes de usarlos en planos, presupuestos u obras. Guarde copias de sus proyectos. Lea `AVISO_BETA.txt`.
 
 ## Cómo se hizo
 
@@ -14,8 +14,7 @@ Ve a **[Releases](../../releases/latest)** y baja el archivo de tu sistema:
 
 | Sistema | Archivo | Cómo se instala |
 |---|---|---|
-| Windows 10/11 (64 bits) | `Planigear-<versión>-windows-instalador.exe` | Doble clic y seguir el asistente |
-| Windows sin instalar | `Planigear-<versión>-windows-portable.zip` | Descomprimir y abrir `Planigear.exe` |
+| Windows 10/11 (64 bits) | `Planigear-<versión>-windows-portable.zip` | Descomprimir y abrir `Planigear.exe` (no se instala) |
 | Linux Mint, Ubuntu, Debian | `Planigear-<versión>-linux-amd64.deb` | Doble clic → «Instalar paquete» |
 | Otras distribuciones Linux | `Planigear-<versión>-linux-x86_64.AppImage` | Permitir ejecutar y doble clic |
 

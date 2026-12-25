@@ -1,10 +1,10 @@
-PLANDRA — LICENCIA DE USO (SOFTWARE PROPIETARIO DE USO GRATUITO)
+PLANIGEAR — LICENCIA DE USO (SOFTWARE PROPIETARIO DE USO GRATUITO)
 
 Copyright (c) 2026 Alonso Frederik Arauz Jordan, de nacionalidad panameña.
 Todos los derechos reservados.
 Identificador de la obra: PLD-8E9961BF-A3EF-4497-9ADE-B1838F4C5F90
 
-Plandra (el «Software») es una obra creada en la República de Panamá por
+Planigear (el «Software») es una obra creada en la República de Panamá por
 Alonso Frederik Arauz Jordan (el «Titular»), su autor y único titular
 de los derechos. El Software NO es software libre ni de código abierto. Se
 distribuye de forma gratuita bajo las condiciones siguientes.
@@ -69,4 +69,4 @@ distribuye de forma gratuita bajo las condiciones siguientes.
 10. LEY APLICABLE
    Esta licencia se rige por las leyes de la República de Panamá.
 
-Contacto: plandra507@gmail.com
+Contacto: contact@planigear.com
