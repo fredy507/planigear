@@ -38,8 +38,8 @@
           a.querySelector('.archivo').textContent = asset.name + ' · ' + mb(asset.size);
         }
       });
-      // Botón principal: directo al instalador del sistema del visitante.
-      var ua = navigator.userAgent, suf = /Windows/.test(ua) ? 'windows-instalador.exe' : /Linux/.test(ua) && !/Android/.test(ua) ? 'linux-amd64.deb' : null;
+      // Botón principal: directo al archivo del sistema del visitante.
+      var ua = navigator.userAgent, suf = /Windows/.test(ua) ? 'windows-portable.zip' : /Linux/.test(ua) && !/Android/.test(ua) ? 'linux-amd64.deb' : null;
       var destino = suf && document.querySelector('.descarga[data-sufijo="'+suf+'"]');
       if (destino && destino.href.indexOf('/download/') > 0){
         var b = document.getElementById('boton-principal');
@@ -173,8 +173,8 @@
 
   // --- Visor de capturas ---
   var visor = document.getElementById('visor');
-  document.querySelectorAll('.galeria img').forEach(function(img){
-    img.addEventListener('click', function(){ visor.querySelector('img').src = img.src; visor.showModal(); });
+  document.querySelectorAll('[data-ampliar]').forEach(function(b){
+    b.addEventListener('click', function(){ var img = b.querySelector('img'), v = visor.querySelector('img'); v.src = img.src; v.alt = img.alt; visor.showModal(); });
   });
   visor.addEventListener('click', function(){ visor.close(); });
 
